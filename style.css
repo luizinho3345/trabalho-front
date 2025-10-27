@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.mapa {
+  position: relative;
+  display: inline-block;
+}
+
+/* Contêiner do marcador + tooltip */
+.marcador-container {
+  position: absolute;
+}
+
+/* Pontinho vermelho clicável */
+.marcador {
+  background-color: rgb(121, 120, 120);
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  position: relative;
+  border: 2px solid white;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+/* Caixa de texto do marcador */
+.tooltip {
+  z-index: 100 ;
+  display: none;
+  position: absolute;
+  top: -10px;
+  left: 25px;
+  background-color: white;
+  border: 1px solid #000;
+  padding: 10px 14px;        /* aumentei o espaçamento interno */
+  border-radius: 8px;
+  white-space: normal;       /* permite quebrar linha */
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+  width: 250px;              /* tamanho fixo maior */
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+
+/* Mostra o texto quando o mouse passa por cima */
+.marcador:hover + .tooltip {
+  display: block;
+}
